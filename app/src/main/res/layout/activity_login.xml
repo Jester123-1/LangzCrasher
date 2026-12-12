@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121420"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- KOTAK LOGO ATAS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_border_yellow"
+            android:padding="24dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp">
+
+            <!-- GANTI GAMBAR DI SINI -->
+            <ImageView
+                android:id="@+id/imgLogo"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:background="#000000"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LANGZCRASHER"
+                android:textColor="#FF5555"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Status System Online -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_border_green"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="6dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="#00FF00"
+                    android:layout_marginEnd="8dp"/>
+                    
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SYSTEM ONLINE"
+                    android:textColor="#00FF00"
+                    android:textSize="12sp"
+                    android:letterSpacing="0.2"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- KOTAK AUTHENTICATION BAWAH -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_border_cyan"
+            android:padding="20dp"
+            android:layout_marginBottom="30dp">
+
+            <!-- Header Authentication -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="AUTHENTICATION"
+                    android:textColor="#FFCC00"
+                    android:textSize="14sp"
+                    android:letterSpacing="0.2"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="■ ■"
+                    android:textColor="#FF0000"/>
+            </LinearLayout>
+
+            <!-- Username -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_input"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👤"
+                    android:textSize="20sp"
+                    android:layout_marginEnd="12dp"/>
+                <EditText
+                    android:id="@+id/etUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:hint="USERNAME"
+                    android:textColorHint="#555566"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:letterSpacing="0.1"
+                    android:inputType="text"/>
+            </LinearLayout>
+
+            <!-- Password -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_input"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔒"
+                    android:textSize="20sp"
+                    android:layout_marginEnd="12dp"/>
+                <EditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="PASSWORD"
+                    android:textColorHint="#555566"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:letterSpacing="0.1"
+                    android:inputType="textPassword"/>
+            </LinearLayout>
+
+            <!-- Security Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="SECURITY"
+                        android:textColor="#888899"
+                        android:textSize="10sp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="▪ ENCRYPTED"
+                        android:textColor="#FFCC00"
+                        android:textSize="10sp"/>
+                </LinearLayout>
+                
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:orientation="horizontal">
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#55FF55" android:layout_marginEnd="2dp"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#55FF55" android:layout_marginEnd="2dp"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#55FF55" android:layout_marginEnd="2dp"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#55FF55" android:layout_marginEnd="2dp"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#FFCC00" android:layout_marginEnd="2dp"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#222233" android:layout_marginEnd="2dp"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#222233" android:layout_marginEnd="2dp"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="#222233"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Tombol Login -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="LOGIN"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.1"
+                android:background="@drawable/bg_btn_login_red"/>
+
+            <TextView
+                android:id="@+id/tvInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="#FFAA00"
+                android:textSize="12sp"
+                android:layout_marginTop="16dp"
+                android:gravity="center"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
