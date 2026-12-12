@@ -17,9 +17,11 @@ public class LoginActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_login);
+        setContentView(R.layout.activity_login); // Ini yang manggil XML lo
 
         prefs = new SenderPrefs(this);
+        
+        // Pastiin ID ini SAMA PERSIS sama yang ada di activity_login.xml
         etUsername = findViewById(R.id.etUsername);
         etPassword = findViewById(R.id.etPassword);
         btnLogin = findViewById(R.id.btnLogin);
@@ -37,24 +39,26 @@ public class LoginActivity extends AppCompatActivity {
                     return;
                 }
 
-                if (user.equals(SenderPrefs.OWNER_USER) && pass.equals(SenderPrefs.OWNER_PASS)) {
+                // Cek akun owner
+                if (user.equals("langz") && pass.equals("LANGZ7")) {
                     prefs.setMode(SenderPrefs.MODE_GLOBAL);
                     prefs.setOwner(true);
                     prefs.setUsername(user);
-                    tvInfo.setTextColor(0xFF00FF00);
-                    tvInfo.setText("LOGIN BERHASIL! Mode: GLOBAL SENDER");
-                    startActivity(new Intent(LoginActivity.this, MainActivity.class));
-                    finish();
+                    
+                    Intent i = new Intent(LoginActivity.this, MainActivity.class);
+                    startActivity(i);
+                    finish(); 
                     return;
                 }
 
-                if (user.equals(SenderPrefs.USER_USER) && pass.equals(SenderPrefs.USER_PASS)) {
+                // Cek akun user biasa
+                if (user.equals("user") && pass.equals("user123")) {
                     prefs.setMode(SenderPrefs.MODE_PRIVATE);
                     prefs.setOwner(false);
                     prefs.setUsername(user);
-                    tvInfo.setTextColor(0xFF00FF00);
-                    tvInfo.setText("LOGIN BERHASIL! Mode: PRIVATE SENDER");
-                    startActivity(new Intent(LoginActivity.this, MainActivity.class));
+                    
+                    Intent i = new Intent(LoginActivity.this, MainActivity.class);
+                    startActivity(i);
                     finish();
                     return;
                 }
@@ -64,4 +68,4 @@ public class LoginActivity extends AppCompatActivity {
             }
         });
     }
-            }
+                    }
