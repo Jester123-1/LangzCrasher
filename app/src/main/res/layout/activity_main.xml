@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MODE: GLOBAL SENDER"
+            android:textColor="#FF0000"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etTarget"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Masukkan nomor target (62xxx)"
+            android:textColorHint="#666666"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:inputType="phone"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PILIH FITUR:"
+            android:textColor="#FF0000"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgFitur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton android:id="@+id/rbForClose" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="For Close" android:textColor="#FFFFFF" android:buttonTint="#FF0000" android:padding="10dp" android:checked="true"/>
+            <RadioButton android:id="@+id/rbLockChat" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lock Chat" android:textColor="#FFFFFF" android:buttonTint="#FF0000" android:padding="10dp"/>
+            <RadioButton android:id="@+id/rbDelayInvisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Delay Invisible" android:textColor="#FFFFFF" android:buttonTint="#FF0000" android:padding="10dp"/>
+            <RadioButton android:id="@+id/rbDelay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Delay" android:textColor="#FFFFFF" android:buttonTint="#FF0000" android:padding="10dp"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnSendBug"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="SEND BUG"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:background="@drawable/bg_btn_send"/>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#00FF00"
+            android:textSize="13sp"
+            android:layout_marginTop="16dp"
+            android:gravity="center"/>
+    </LinearLayout>
+</ScrollView>
