@@ -9,11 +9,6 @@ public class SenderPrefs {
     private static final String KEY_OWNER = "is_owner";
     private static final String KEY_USER = "username";
 
-    public static final String OWNER_USER = "langz";
-    public static final String OWNER_PASS = "LANGZ7";
-    public static final String USER_USER = "user";
-    public static final String USER_PASS = "user123";
-
     public static final String MODE_GLOBAL = "global";
     public static final String MODE_PRIVATE = "private";
 
